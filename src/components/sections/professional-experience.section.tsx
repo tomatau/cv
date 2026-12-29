@@ -19,7 +19,7 @@ import {
   ViewTransition,
 } from 'react'
 
-const NUM_ITEMS_TO_SHOW_RESPONSIBILITIES = 2
+const NUM_ITEMS_TO_SHOW_RESPONSIBILITIES = 3
 
 type JobOverlayContextValue = {
   overlay: ProfessionalExperience['id'] | null

@@ -178,23 +178,34 @@ const beamery: ProfessionalExperience = {
   },
   responsibilities: [
     {
-      text: `Owned and developed the “Suggestions” microservices product in my first quarter in the role, the company's first AI offering critical to the AI sales pitch producing $3m in ARR.`,
-      exhaustive: Exhaustive.exhaustive,
+      text: `Tech lead for around 3 years, including 2 as the team's de facto manager under the VP of Engineering, until an Engineering Manager was appointed.`,
     },
     {
-      text: `Leading the cross team "Frontend tribe” for over 12-26 frontend engineers and 8 QA engineers - to foster knowledge sharing, and standardisation of MFE architecture, multi-anguage, improving scalability and developer efficiency.`,
+      text: `Grew the team from 2 engineers: signed off 4 engineering hires as tech lead, mentored a graduate into the team, and recruited a scrum master and 2 QA engineers.`,
+    },
+    {
+      text: `Helped design the frontend technical interview stages over several iterations, and coordinated special interest groups.`,
+    },
+    {
+      text: `Led the cross-team “Frontend tribe” of 12–26 frontend engineers and 8 QA engineers, fostering knowledge sharing and standardising micro-frontend (MFE) architecture and multi-language support.`,
+    },
+    {
+      text: `Owned and developed the “Suggestions” microservices product in my first quarter in the role, the company's first AI offering, critical to the AI sales pitch producing $3m in ARR.`,
     },
     {
       text: `Leading technical strategy of micro-frontend (MFE) architecture across 8-16 teams, owning the MFE orchestration platform.`,
+      exhaustive: Exhaustive.exhaustive,
     },
     {
       text: `Leading new frontend development enablement team of 6 engineers.`,
+      exhaustive: Exhaustive.exhaustive,
     },
     {
-      text: `Leading technical rollout and adoption of the Design System used across 31 projects, saving over 40,000 hours of effort over 2 years.`,
+      text: `Led technical rollout and adoption of the Design System used across 31 projects, saving over 40,000 hours of effort over 2 years.`,
     },
     {
       text: `Leading technical rollout of WCAG 2.1 AA compliance, a critical aspect of multi million pound contract renewals.`,
+      exhaustive: Exhaustive.exhaustive,
     },
     {
       text: `Migrating legacy monolithic systems to independently owned services.`,
