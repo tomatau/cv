@@ -34,7 +34,7 @@ export function EducationSection() {
               <span>{edu.period.from}</span>
               {edu.period.to && (
                 <>
-                  &mdash;
+                  <span className='date-separator'>&mdash;</span>
                   <span>{edu.period.to}</span>
                 </>
               )}

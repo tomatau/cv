@@ -21,7 +21,7 @@
     display: none;
   }
 
-  @media (max-width: 768px) {
+  @media screen and (max-width: 800px) {
     .control-panel {
       width: 100%;
       height: auto;
@@ -29,17 +29,12 @@
       padding: 8px;
       gap: 0.5rem;
       align-items: center;
+      --skills-select-min-width: 0;
+      --skills-select-max-width: none;
     }
 
     .menu-button {
       display: flex;
-      align-items: center;
-      justify-content: center;
-      background: none;
-      border: none;
-      padding: 4px;
-      cursor: pointer;
-      color: var(--clr-foreground);
       flex-shrink: 0;
     }
 
@@ -62,24 +57,22 @@
       flex: 2;
     }
 
-    .control-panel .control > label,
-    .control-panel .switchLabel {
-      display: none;
+    /* Visually hide labels but keep them in the accessibility tree.
+       display:none would strip accessible names from the controls. */
+    .control-panel .control > label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
     }
 
     .control-panel .control > input {
-      width: 100%;
       min-width: 0;
-    }
-
-    /* Override react-select inline min-width on mobile */
-    .control-panel .control > div {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .control-panel .control > div > div {
-      min-width: 0 !important;
     }
   }
 }
@@ -88,5 +81,11 @@
   .control-panel .control > input {
     width: 12rem;
     min-height: 30px;
+  }
+
+  @media screen and (max-width: 800px) {
+    .control-panel .control > input {
+      width: 100%;
+    }
   }
 }

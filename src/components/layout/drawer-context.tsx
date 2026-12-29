@@ -1,4 +1,5 @@
-import { createContext, ReactNode, useContext, useState } from 'react'
+import { createContext, ReactNode, useContext, useEffect, useState } from 'react'
+import { usePreventOverflow } from '@/components/utils'
 
 type DrawerContextValue = {
   isOpen: boolean
@@ -16,12 +17,25 @@ const DrawerContext = createContext<DrawerContextValue>({
 
 export function DrawerProvider({ children }: { children: ReactNode }) {
   const [isOpen, setIsOpen] = useState(false)
+  const close = () => setIsOpen(false)
+
+  usePreventOverflow({ enabled: isOpen })
+
+  useEffect(() => {
+    if (!isOpen) return
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') close()
+    }
+    document.addEventListener('keydown', onKeyDown)
+    return () => document.removeEventListener('keydown', onKeyDown)
+  }, [isOpen])
+
   return (
     <DrawerContext
       value={{
         isOpen,
         open: () => setIsOpen(true),
-        close: () => setIsOpen(false),
+        close,
       }}
     >
       {children}

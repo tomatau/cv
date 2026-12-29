@@ -12,7 +12,6 @@ import {
   SkillsSection,
   SocialSection,
 } from '@/components/sections'
-import { BrowserWarning } from '@/components/utils/browser-warning.component'
 
 function Cv() {
   const { isOpen, close } = useDrawer()
@@ -43,7 +42,6 @@ export function App() {
         <DrawerProvider>
           <JobOverlayProvider>
             <body>
-              <BrowserWarning />
               <ControlPanel />
               <Cv />
             </body>

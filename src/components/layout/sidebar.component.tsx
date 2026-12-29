@@ -5,9 +5,9 @@ import { useDrawer } from './drawer-context'
 export function Sidebar({ children }: { children: ReactNode }) {
   const { isOpen, close } = useDrawer()
   return (
-    <aside className={`sidebar ${isOpen ? 'open' : ''}`}>
+    <aside id='sidebar' className={`sidebar ${isOpen ? 'open' : ''}`}>
       <button
-        className='sidebar-close web-only'
+        className='sidebar-close icon-button web-only'
         onClick={close}
         aria-label='Close menu'
       >

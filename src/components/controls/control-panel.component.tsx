@@ -7,10 +7,16 @@ import { useControlsContext } from './use-controls-context'
 
 export function ControlPanel() {
   const controls = useControlsContext()
-  const { open } = useDrawer()
+  const { isOpen, open } = useDrawer()
   return (
     <aside className='control-panel web-only'>
-      <button className='menu-button' onClick={open} aria-label='Open menu'>
+      <button
+        className='menu-button icon-button'
+        onClick={open}
+        aria-label='Open menu'
+        aria-expanded={isOpen}
+        aria-controls='sidebar'
+      >
         <Menu size={20} />
       </button>
       <ToggleControl
