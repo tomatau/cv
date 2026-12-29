@@ -12,4 +12,15 @@
       'content sidebar';
     justify-content: center;
   }
+
+  @media (max-width: 768px) {
+    body {
+      grid-template-areas:
+        'controls'
+        'content';
+      grid-template-rows: auto 1fr;
+      grid-template-columns: minmax(0, 1fr);
+      justify-content: stretch;
+    }
+  }
 }

@@ -191,11 +191,9 @@ function ProfessionalExperienceItem({
     >
       <div className='headings'>
         <h3 className='with-dot'>
-          {experience.period.from}
-          <br />
-          &mdash;
-          <br />
-          {experience.period.to ?? 'Present'}
+          <span>{experience.period.from}</span>
+          <span className='date-separator'>&mdash;</span>
+          <span>{experience.period.to ?? 'Present'}</span>
         </h3>
       </div>
       {isOpen ? (
