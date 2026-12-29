@@ -5,6 +5,8 @@ import { useFilterExhaustive } from '../utils'
 
 export function InterestsSection() {
   const filteredInterests = useFilterExhaustive(interests)
+  if (filteredInterests.length === 0) return null
+
   return (
     <div className='segment' data-segment='personal-interests'>
       <div className='section-group'>
