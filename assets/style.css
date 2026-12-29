@@ -24,4 +24,8 @@
   * {
     print-color-adjust: exact;
   }
+
+  body {
+    background-color: white;
+  }
 }

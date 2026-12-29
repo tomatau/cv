@@ -8,6 +8,7 @@ export const interests = [
         text: 'My dog, Forest, is very important to me. I give him a healthy lifestyle — In return, he does the same for me.',
       },
     ],
+    exhaustive: Exhaustive.exhaustive,
   },
   {
     heading: 'Football',
@@ -16,6 +17,7 @@ export const interests = [
         text: 'A lifelong fan of Newcastle United FC and enjoy playing 5 or 7-a-side football.',
       },
     ],
+    exhaustive: Exhaustive.exhaustive,
   },
   {
     heading: 'Calisthenics',
@@ -24,6 +26,7 @@ export const interests = [
         text: 'Regular exercise in my spare time such as calisthenics and biking.',
       },
     ],
+    exhaustive: Exhaustive.exhaustive,
   },
   {
     heading: 'Permaculture',
@@ -32,6 +35,7 @@ export const interests = [
         text: 'The design principle created by Bill Mollison and David Holmgren is something I find fascinating.',
       },
     ],
+    exhaustive: Exhaustive.exhaustive,
   },
   {
     heading: 'Philosophy',
@@ -58,5 +62,6 @@ export const interests = [
         text: 'In an aspiration to live a self sustainable lifestyle, I like to read up and learn about building construction, renewable energy integrations, carpentry and sustainable house design.',
       },
     ],
+    exhaustive: Exhaustive.exhaustive,
   },
 ]

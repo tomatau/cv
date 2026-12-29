@@ -617,6 +617,7 @@ const metail: ProfessionalExperience = {
 
 const transversal: ProfessionalExperience = {
   id: 'transversal',
+  exhaustive: Exhaustive.exhaustive,
   period: {
     from: `Sep 2013`,
     to: `Feb 2014`,
@@ -659,6 +660,7 @@ const transversal: ProfessionalExperience = {
 
 const austnews: ProfessionalExperience = {
   id: 'austnews',
+  exhaustive: Exhaustive.exhaustive,
   period: {
     from: `Feb 2012`,
     to: `Apr 2013`,
