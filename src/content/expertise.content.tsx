@@ -6,21 +6,28 @@ type Expertise = {
   details: DetailNode[]
 }
 
+// Only part of the Beamery period, so these cannot come from its dates
+const BEAMERY_YEARS = { manager: 2, techLead: 3, principal: 3 }
+
 export const expertise: Expertise[] = [
   {
     heading: 'Leadership',
     details: [
       {
-        text: `${formatYears(yearsAcross(['framer', 'beamery']))} experience as a tech lead, including ${yearsAcross(['beamery'])} as a department principal engineer`,
+        text: `${formatYears(BEAMERY_YEARS.manager + yearsSince('framer'))} managing engineers, currently with 11 direct reports across two teams`,
         children: [
-          {
-            text: 'Leading a team of 10 engineers in a Series D unicorn',
-            exhaustive: Exhaustive.exhaustive,
-          },
           {
             text: 'Owning billing, plans and the AI credit platform',
             exhaustive: Exhaustive.exhaustive,
           },
+        ],
+      },
+      {
+        text: 'Coached engineers to mid-level and senior promotions at Beamery and Framer',
+      },
+      {
+        text: `${formatYears(BEAMERY_YEARS.techLead + yearsSince('framer'))} as a tech lead across two scale-ups, including ${BEAMERY_YEARS.principal} as a department principal engineer`,
+        children: [
           {
             text: 'Enabling over 40 engineers in delivery teams',
             exhaustive: Exhaustive.exhaustive,

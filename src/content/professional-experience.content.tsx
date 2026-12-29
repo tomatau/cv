@@ -32,10 +32,16 @@ const framer: ProfessionalExperience = {
   },
   responsibilities: [
     {
-      text: `Sole manager of a team of 10 engineers within a Series D unicorn start-up, guiding the team through 50% ARR growth. Tech Lead is the level above Engineering Manager on Framer's management track.`,
+      text: `Sole manager of 11 engineers across two teams within a Series D unicorn start-up, guiding them through 50% ARR growth. Tech Lead is the level above Engineering Manager on Framer's management track.`,
     },
     {
       text: `Responsible for 1:1s, performance reviews, career development, team direction and roadmap.`,
+    },
+    {
+      text: `Coached an engineer to a senior promotion.`,
+    },
+    {
+      text: `Grew a second team out of the first, and developing its future leadership.`,
     },
     {
       text: `Owning hiring decisions, with 7 hires approved.`,
@@ -181,7 +187,7 @@ const beamery: ProfessionalExperience = {
       text: `Tech lead for around 3 years, including 2 as the team's de facto manager under the VP of Engineering, until an Engineering Manager was appointed.`,
     },
     {
-      text: `Grew the team from 2 engineers: signed off 4 engineering hires as tech lead, mentored a graduate into the team, and recruited a scrum master and 2 QA engineers.`,
+      text: `Grew the team from 2 engineers: signed off 4 engineering hires as tech lead, coached a graduate to a mid-level promotion, and recruited a scrum master and 2 QA engineers.`,
     },
     {
       text: `Helped design the frontend technical interview stages over several iterations, and coordinated special interest groups.`,
