@@ -19,5 +19,5 @@ To save a PDF version:
 
 ## Samples
 
-- [Minimal version](./thomas-hudspith-tatham%20minimal%20lead-engineer.pdf)
-- [Exhaustive version](./thomas-hudspith-tatham%20exhaustive%20lead-engineer.pdf)
+- [Minimal version](./thomas-hudspith-tatham%20minimal%20engineering-manager.pdf)
+- [Exhaustive version](./thomas-hudspith-tatham%20exhaustive%20engineering-manager.pdf)
