@@ -32,7 +32,7 @@ const framer: ProfessionalExperience = {
   },
   responsibilities: [
     {
-      text: `Sole manager of 11 engineers across two teams within a Series D unicorn start-up, guiding them through 50% ARR growth. Tech Lead is the level above Engineering Manager on Framer's management track.`,
+      text: `Sole manager of 11 engineers across two teams within a Series D unicorn scale-up, guiding them through 50% ARR growth. Tech Lead is the level above Engineering Manager on Framer's management track.`,
     },
     {
       text: `Responsible for 1:1s, performance reviews, career development, team direction and roadmap.`,
@@ -41,7 +41,7 @@ const framer: ProfessionalExperience = {
       text: `Coached an engineer to a senior promotion.`,
     },
     {
-      text: `Grew a second team out of the first, and developing its future leadership.`,
+      text: `Grew a second team out of the first, now developing its future leadership.`,
     },
     {
       text: `Owning hiring decisions, with 7 hires approved.`,
@@ -100,7 +100,7 @@ const dendra: ProfessionalExperience = {
   },
   responsibilities: [
     {
-      text: `Lead product development of the customer facing rebrand resulting in significant upscales and retention.`,
+      text: `Led product development of the customer facing rebrand resulting in significant upscales and retention.`,
       children: [
         {
           text: 'Responsible for scoping, discovery, technical strategy, success measures and documentation',
@@ -167,6 +167,9 @@ const dendra: ProfessionalExperience = {
   ],
 }
 
+// Only part of the Beamery period, so these cannot come from its dates
+export const BEAMERY_YEARS = { manager: 2, techLead: 3, principal: 3 }
+
 const beamery: ProfessionalExperience = {
   id: 'beamery',
   period: {
@@ -184,7 +187,7 @@ const beamery: ProfessionalExperience = {
   },
   responsibilities: [
     {
-      text: `Tech lead for around 3 years, including 2 as the team's de facto manager under the VP of Engineering, until an Engineering Manager was appointed.`,
+      text: `Tech lead for around ${BEAMERY_YEARS.techLead} years, including ${BEAMERY_YEARS.manager} as the team's de facto manager under the VP of Engineering, until an Engineering Manager was appointed.`,
     },
     {
       text: `Grew the team from 2 engineers: signed off 4 engineering hires as tech lead, coached a graduate to a mid-level promotion, and recruited a scrum master and 2 QA engineers.`,
@@ -199,22 +202,22 @@ const beamery: ProfessionalExperience = {
       text: `Owned and developed the “Suggestions” microservices product in my first quarter in the role, the company's first AI offering, critical to the AI sales pitch producing $3m in ARR.`,
     },
     {
-      text: `Leading technical strategy of micro-frontend (MFE) architecture across 8-16 teams, owning the MFE orchestration platform.`,
+      text: `Led technical strategy of MFE architecture across 8–16 teams, owning the MFE orchestration platform.`,
       exhaustive: Exhaustive.exhaustive,
     },
     {
-      text: `Leading new frontend development enablement team of 6 engineers.`,
+      text: `Led a new frontend development enablement team of 6 engineers.`,
       exhaustive: Exhaustive.exhaustive,
     },
     {
       text: `Led technical rollout and adoption of the Design System used across 31 projects, saving over 40,000 hours of effort over 2 years.`,
     },
     {
-      text: `Leading technical rollout of WCAG 2.1 AA compliance, a critical aspect of multi million pound contract renewals.`,
+      text: `Led technical rollout of WCAG 2.1 AA compliance, a critical aspect of multi million pound contract renewals.`,
       exhaustive: Exhaustive.exhaustive,
     },
     {
-      text: `Migrating legacy monolithic systems to independently owned services.`,
+      text: `Migrated legacy monolithic systems to independently owned services.`,
       exhaustive: Exhaustive.exhaustive,
     },
   ],
@@ -354,7 +357,7 @@ const just: ProfessionalExperience = {
       exhaustive: Exhaustive.exhaustive,
     },
     {
-      text: `Lead the build of the company's OpenID Connect provider, providing a centralised login system and heightened security.`,
+      text: `Led the build of the company's OpenID Connect provider, providing a centralised login system and heightened security.`,
     },
     {
       text: `Built the initial product demo, a proof of concept giving stakeholders the confidence to invest in product proposal.`,

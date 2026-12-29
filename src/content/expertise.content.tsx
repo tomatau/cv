@@ -1,3 +1,4 @@
+import { BEAMERY_YEARS } from './professional-experience.content'
 import { DetailNode, Exhaustive } from './types'
 import { formatYears, yearsAcross, yearsSince } from './years-across'
 
@@ -5,9 +6,6 @@ type Expertise = {
   heading: string
   details: DetailNode[]
 }
-
-// Only part of the Beamery period, so these cannot come from its dates
-const BEAMERY_YEARS = { manager: 2, techLead: 3, principal: 3 }
 
 export const expertise: Expertise[] = [
   {
@@ -39,7 +37,7 @@ export const expertise: Expertise[] = [
         ],
       },
       {
-        text: 'Lead department level front-end engineering alignment',
+        text: 'Led department level front-end engineering alignment',
         children: [
           {
             text: 'Across 12 teams and over 20 front-end engineers',
@@ -61,7 +59,7 @@ export const expertise: Expertise[] = [
         ],
       },
       {
-        text: 'Lead delivery on dozens of customer facing and internal products',
+        text: 'Led delivery on dozens of customer facing and internal products',
         children: [
           {
             text: 'Technical discovery, collaboration, documentation, delegation, goal and scope setting, success measures and stakeholder reporting',
