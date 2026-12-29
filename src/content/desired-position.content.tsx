@@ -1,3 +1,3 @@
 export const desiredPosition = {
-  position: 'Tech Lead',
+  position: 'Engineering Manager',
 }
