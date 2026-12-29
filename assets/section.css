@@ -126,6 +126,10 @@
       flex-direction: column;
       gap: 0;
     }
+
+    .date-separator {
+      color: var(--clr-decoration-muted);
+    }
   }
 
   @media (max-width: 768px) {
