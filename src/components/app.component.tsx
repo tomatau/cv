@@ -12,8 +12,15 @@ import {
   SocialSection,
 } from '@/components/sections'
 import { BrowserWarning } from '@/components/utils/browser-warning.component'
+import { useState } from 'react'
 
-function Cv() {
+function Cv({
+  drawerOpen,
+  onDrawerClose,
+}: {
+  drawerOpen: boolean
+  onDrawerClose: () => void
+}) {
   return (
     <>
       <main className='content'>
@@ -23,23 +30,34 @@ function Cv() {
         <ProfessionalExperienceSection />
         <InterestsSection />
       </main>
-      <Sidebar>
+      <Sidebar isOpen={drawerOpen} onClose={onDrawerClose}>
         <SocialSection />
         <SkillsSection />
       </Sidebar>
+      {drawerOpen && (
+        <div
+          className='drawer-backdrop web-only'
+          onClick={onDrawerClose}
+          aria-hidden
+        />
+      )}
     </>
   )
 }
 
 export function App() {
+  const [drawerOpen, setDrawerOpen] = useState(false)
   return (
     <Html>
       <ControlsProvider>
         <JobOverlayProvider>
           <body>
             <BrowserWarning />
-            <ControlPanel />
-            <Cv />
+            <ControlPanel onMenuClick={() => setDrawerOpen(true)} />
+            <Cv
+              drawerOpen={drawerOpen}
+              onDrawerClose={() => setDrawerOpen(false)}
+            />
           </body>
         </JobOverlayProvider>
       </ControlsProvider>
