@@ -74,11 +74,9 @@
     writing-mode: sideways-lr;
   }
 
-  @media (max-width: 768px) {
+  @media screen and (max-width: 800px) {
     .section-group h2 {
       writing-mode: horizontal-tb;
-      font-size: var(--sub-header-font-size);
-      color: var(--clr-sub-heading);
       text-transform: uppercase;
       font-weight: 600;
     }

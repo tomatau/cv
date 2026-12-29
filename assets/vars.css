@@ -39,7 +39,14 @@
   --wide-spacing: 0.05rem;
 }
 
-@media (max-width: 768px) {
+/*
+ * Mobile breakpoint: 800px sits just above --page-width (21cm ≈ 794px).
+ * Below this, the fixed-width desktop layout would overflow the viewport.
+ * The `screen` keyword keeps these styles from applying to A4 print (≈794px).
+ * CSS custom properties cannot be used in @media queries, so the value is
+ * repeated across files — keep it in sync with --page-width.
+ */
+@media screen and (max-width: 800px) {
   :root {
     --base-font-size: 12pt;
     --header-font-size: calc(var(--base-font-size) * 1.6);

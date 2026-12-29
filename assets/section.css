@@ -42,7 +42,7 @@
     }
   }
 
-  @media (max-width: 768px) {
+  @media screen and (max-width: 800px) {
     .section,
     .content .section {
       grid-template: 'headings' 'details';
@@ -68,13 +68,6 @@
 
     .section-group {
       position: static;
-      margin-top: 2rem;
-      margin-bottom: 0.5rem;
-
-      + .section,
-      + .icon-decoration {
-        margin-top: 0;
-      }
     }
 
     /* More breathing room between stacked sections */
@@ -132,10 +125,16 @@
     }
   }
 
-  @media (max-width: 768px) {
+  @media screen and (max-width: 800px) {
     .headings h3.with-dot {
       flex-direction: row;
       gap: 0.5rem;
+    }
+  }
+
+  @media print {
+    .section.decorated {
+      break-inside: avoid;
     }
   }
 }

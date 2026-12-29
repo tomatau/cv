@@ -33,7 +33,7 @@
     }
   }
 
-  @media (max-width: 768px) {
+  @media screen and (max-width: 800px) {
     .headings {
       padding-right: 0;
       text-align: left;
@@ -112,14 +112,6 @@
     }
   }
 
-  @media (max-width: 768px) {
-    .icon-decoration {
-      margin-top: 0.4rem;
-      padding-right: 0;
-      border-top: none;
-    }
-  }
-
   .with-dot {
     position: relative;
 
@@ -137,7 +129,7 @@
     }
   }
 
-  @media (max-width: 768px) {
+  @media screen and (max-width: 800px) {
     .with-dot::after {
       display: none;
     }

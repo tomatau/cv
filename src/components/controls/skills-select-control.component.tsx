@@ -29,8 +29,8 @@ export function SkillsSelectControl() {
         styles={{
           control: (baseStyles, state) => ({
             ...baseStyles,
-            minWidth: '13rem',
-            maxWidth: '18rem',
+            minWidth: 'var(--skills-select-min-width, 13rem)',
+            maxWidth: 'var(--skills-select-max-width, 18rem)',
             minHeight: '30px',
             borderColor: 'black',
             borderRadius: '2px',
