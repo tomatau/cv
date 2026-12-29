@@ -21,7 +21,7 @@ const framer: ProfessionalExperience = {
   period: {
     from: `Sep 2025`,
   },
-  role: 'Tech Lead',
+  role: 'Tech Lead (engineering management)',
   establishment: {
     name: 'Framer',
     location: 'Remote',
@@ -32,13 +32,19 @@ const framer: ProfessionalExperience = {
   },
   responsibilities: [
     {
-      text: `Leading a team of 10 engineers within a Series D unicorn start-up, guiding the team through 50% ARR growth.`,
+      text: `Sole manager of a team of 10 engineers within a Series D unicorn start-up, guiding the team through 50% ARR growth. Tech Lead is the level above Engineering Manager on Framer's management track.`,
     },
     {
-      text: `Owning the billing and plans infrastructure and flows.`,
+      text: `Responsible for 1:1s, performance reviews, career development, team direction and roadmap.`,
     },
     {
-      text: `Owning the AI credit platform used in the agentic release.`,
+      text: `Owning hiring decisions, with 7 hires approved.`,
+    },
+    {
+      text: `Owning the billing and plans infrastructure, and the AI credit platform used in the agentic release.`,
+    },
+    {
+      text: `Running the team's weekly support rotation and pager duty for enterprise and B2C payment systems.`,
     },
     {
       text: `Building systems for AI integrations, billing, forms, phishing and spam incident handling, and analytics features such as A/B testing.`,

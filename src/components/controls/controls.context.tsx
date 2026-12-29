@@ -1,4 +1,4 @@
-import { Exhaustive } from '@/content'
+import { desiredPosition, Exhaustive } from '@/content'
 import { createContext, Dispatch, SetStateAction } from 'react'
 
 export type ControlsContextValue = {
@@ -15,7 +15,7 @@ const noop = () => void 0
 export const initialState = {
   exhaustive: Exhaustive.minimal,
   setExhaustive: noop,
-  position: 'Tech Lead',
+  position: desiredPosition.position,
   setPosition: noop,
   skillsFilter: null,
   setSkillsFilter: noop,
