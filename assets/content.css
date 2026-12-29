@@ -7,4 +7,12 @@
     background-color: var(--clr-container);
     min-height: 100vh;
   }
+
+  @media (max-width: 768px) {
+    .content {
+      width: 100%;
+      min-height: auto;
+      padding: 0 1rem 2.5rem;
+    }
+  }
 }

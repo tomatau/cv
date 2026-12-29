@@ -11,4 +11,12 @@
     padding: 0 0.4rem;
     border-radius: 5px;
   }
+
+  @media (max-width: 768px) {
+    .establishment {
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      gap: 0.25rem;
+    }
+  }
 }

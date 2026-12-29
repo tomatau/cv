@@ -16,6 +16,72 @@
     display: flex;
     align-items: center;
   }
+
+  .menu-button {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    .control-panel {
+      width: 100%;
+      height: auto;
+      flex-wrap: wrap;
+      padding: 8px;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .menu-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: none;
+      border: none;
+      padding: 4px;
+      cursor: pointer;
+      color: var(--clr-foreground);
+      flex-shrink: 0;
+    }
+
+    .control-panel .control {
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
+    /* Toggle control sizes to content; input/select controls share remaining space */
+    .control-panel .control:has(.switchRoot) {
+      flex: 0 0 auto;
+    }
+
+    .control-panel .control:not(:has(.switchRoot)) {
+      flex: 1;
+    }
+
+    /* Skills select needs more room for placeholder + selected tags */
+    .control-panel .control:last-child {
+      flex: 2;
+    }
+
+    .control-panel .control > label,
+    .control-panel .switchLabel {
+      display: none;
+    }
+
+    .control-panel .control > input {
+      width: 100%;
+      min-width: 0;
+    }
+
+    /* Override react-select inline min-width on mobile */
+    .control-panel .control > div {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .control-panel .control > div > div {
+      min-width: 0 !important;
+    }
+  }
 }
 
 @layer components {

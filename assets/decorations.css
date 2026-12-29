@@ -32,6 +32,59 @@
       bottom: -5px;
     }
   }
+
+  @media (max-width: 768px) {
+    .headings {
+      padding-right: 0;
+      text-align: left;
+    }
+
+    .decorated .details {
+      border-left: none;
+      border-top: 1px solid
+        oklch(from var(--clr-decoration-muted) calc(l + 0.1) c h);
+      padding-top: 0.5rem;
+    }
+
+    /* Place section icon inline with the section heading */
+    .segment {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      column-gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .segment .section-group {
+      order: 2;
+      margin: 0;
+    }
+
+    .segment .icon-decoration {
+      display: contents;
+    }
+
+    .segment .icon-decoration .headings {
+      order: 1;
+      position: static;
+      width: auto;
+      padding: 0;
+      right: auto;
+      bottom: auto;
+    }
+
+    .segment .icon-decoration .control {
+      order: 3;
+      margin-left: auto;
+    }
+
+    .segment .section,
+    .segment .section-group + .section {
+      order: 4;
+      flex-basis: 100%;
+      margin-top: 0.75rem;
+    }
+  }
 }
 
 @layer components {
@@ -53,6 +106,14 @@
     }
   }
 
+  @media (max-width: 768px) {
+    .icon-decoration {
+      margin-top: 0.4rem;
+      padding-right: 0;
+      border-top: none;
+    }
+  }
+
   .with-dot {
     position: relative;
 
@@ -67,6 +128,12 @@
       position: absolute;
       right: -0.65rem;
       top: 0.4rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .with-dot::after {
+      display: none;
     }
   }
 }
