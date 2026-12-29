@@ -49,11 +49,11 @@
     }
 
     /* Toggle control sizes to content; input/select controls share remaining space */
-    .control-panel .control:has(.switchRoot) {
+    .control-panel .control--toggle {
       flex: 0 0 auto;
     }
 
-    .control-panel .control:not(:has(.switchRoot)) {
+    .control-panel .control:not(.control--toggle) {
       flex: 1;
     }
 

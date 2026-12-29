@@ -15,7 +15,7 @@ export function ToggleControl({
   onCheckedChange,
 }: ToggleProps) {
   return (
-    <div className='control web-only'>
+    <div className='control control--toggle web-only'>
       <label className='switchLabel' htmlFor={id}>
         {label}
       </label>

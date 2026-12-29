@@ -46,7 +46,13 @@
       padding-top: 0.5rem;
     }
 
-    /* Place section icon inline with the section heading */
+    /*
+     * Mobile reorders the segment DOM for a horizontal header row:
+     * [icon] [heading] [toggle] on row one, content full-width below.
+     * Desktop keeps the DOM order: vertical heading, then icon row, then content.
+     * display:contents on .icon-decoration lifts its children into the segment
+     * flex container so order alone controls placement — no HTML changes needed.
+     */
     .segment {
       display: flex;
       flex-wrap: wrap;
